@@ -182,9 +182,9 @@
       style="max-width:100%;display:block;margin-bottom:2px;"
     >
       {#each row.yearLabels as yl (yl.year)}
-        <text x={yl.x} y={YEAR_H - 2} font-size="9" font-weight="bold" fill="#42382f"
-          >{yl.year}</text
-        >
+        <text x={yl.x} y={YEAR_H - 2} font-size="9" font-weight="bold" fill="#42382f">
+          {yl.year}
+        </text>
       {/each}
 
       {#each row.monthLabels as ml (ml.x)}
@@ -197,8 +197,10 @@
           y={TOP_H + di * STEP + CELL - 2}
           font-size="8"
           fill="#7d7468"
-          text-anchor="end">{label}</text
+          text-anchor="end"
         >
+          {label}
+        </text>
       {/each}
 
       {#each row.cells as cell (cell.day)}

@@ -10,7 +10,7 @@ explaining how the tracking worked.
 
 - [Astro](https://astro.build) — static site generator (`output: 'static'`)
 - [Svelte 5](https://svelte.dev) — interactive island (calendar + tooltips)
-- [Cloudflare Pages](https://pages.cloudflare.com) — hosting via Git integration
+- [Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/) — static asset hosting via Workers Builds (`npm run build`, `npx wrangler deploy`)
 - Data: build-time fetch from `https://honey-data-public.s3.amazonaws.com/lifetime.csv`
 
 ## Local development
